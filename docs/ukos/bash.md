@@ -16,7 +16,7 @@
 
  **mkdir**  
   Tworzy nowy katalog oraz wszystkie brakujące katalogi nadrzędne o ile te nie istnieją.  
-  Przykład: `mkdir -p docs/ukos"`
+  Przykład: `mkdir -p docs/ukos`
 
  **touch**  
   Tworzy nowy pusty plik lub aktualizuje czas modyfikacju już istniejącego pliku.  

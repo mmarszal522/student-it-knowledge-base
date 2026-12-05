@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <h1>Student IT Knowledge Base</h1>
+    </header>
+    <nav>
+        <section>
+            <a href="../index.html">Strona główna</a>
+            <a href="pages/git.html">Git</a>
+            <a href="pages/dotnet-cli.html">.NET CLI</a>
+        </section>
+    </nav>
+    <main>
+        <section>
+            <p></p>
+        </section>
+        <section>
+            <table>
+                <caption>Bash cheatsheet</caption>
+                <thead>
+                    <tr>
+                        <th>Polecenie</th>
+                        <th>Przykład</th>
+                        <th>Opis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>git clone</th>
+                        <th>Przykład: `git clone https://github.com`</th>
+                        <th>Pobiera (klonuje) istniejące zdalne repozytorium na Twój lokalny komputer.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git status</th>
+                        <th>Przykład: `git status`</th>
+                        <th>Wyświetla aktualny stan repozytorium (pokazuje zmodyfikowane pliki oraz pliki oczekujące na dodanie).</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git add</th>
+                        <th>Przykład: `git add docs/warp/git.md`</th>
+                        <th>Dodaje zmiany w plikach do tzw. przechowalni (staging area), przygotowując je do zatwierdzenia.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git commit</th>
+                        <th>Przykład: `git commit -m "docs: add Git cheatsheet"`</th>
+                        <th>Trwale zapisuje przygotowane zmiany w lokalnej historii repozytorium wraz z wiadomością opisującą zmiany.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git push</th>
+                        <th>Przykład: `git push -u origin feature/git-cheatsheet`</th>
+                        <th>Wysyła Twoje lokalne zatwierdzenia (commity) do zdalnego repozytorium (np. na GitHub).</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git pull</th>
+                        <th>Przykład: `git pull origin main`</th>
+                        <th>Pobiera i automatycznie scala zmiany ze zdalnego repozytorium do Twojej aktualnej gałęzi lokalnej.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git fetch</th>
+                        <th>Przykład: `git fetch origin`</th>
+                        <th>Pobiera informacje o nowych zmianach ze zdalnego repozytorium, ale nie łączy ich automatycznie z Twoim kodem.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git branch</th>
+                        <th>Przykład: `git branch`</th>
+                        <th>Wyświetla listę wszystkich lokalnych gałęzi lub pozwala na utworzenie nowej.</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git switch</th>
+                        <th>Przykład: `git switch -c feature/git-cheatsheet`</th>
+                        <th>Służy do przełączania się między gałęziami (użycie z flagą `-c` tworzy nową gałąź i od razu na nią przełącza).</th>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <th>git log</th>
+                        <th>Przykład: `git log --oneline -3`</th>
+                        <th>Pokazuje historię wykonanych commitów w bieżącej gałęzi.</th>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="../docs/ukos/bash.md">bash.md</a>
+        </section>
+    </main>
+    <footer>
+        <section>
+            <a href="https://www.gnu.org/software/bash/manual/">GNU Bash Manual</a>
+        </section>
+    </footer>
+</body>
+</html>

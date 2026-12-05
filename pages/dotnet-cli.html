@@ -1,3 +1,29 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ściąga .NET CLI — Student IT Knowledge Base</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ściąga .NET CLI (PRG1)</h1>
+    <p>Podstawowe polecenia narzędzia wiersza poleceń .NET do tworzenia, budowania i uruchamiania aplikacji.</p>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Strona główna</a></li>
+        <li><a href="bash.html">Bash</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="dotnet-cli.html">.NET CLI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Najważniejsze polecenia .NET CLI</h2>
+      <div class="table-scroll">
         <table class="command-table">
           <caption>Podstawowe komendy .NET CLI</caption>
           <thead>
@@ -41,3 +67,31 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Kompletna sekwencja utworzenia i uruchomienia aplikacji</h2>
+      <p class="info-note">Poniższe polecenia utworzą nowy projekt konsolowy, zbudują go i uruchomią w terminalu.</p>
+      <pre><code>dotnet new console -n MojaAplikacja
+cd MojaAplikacja
+dotnet restore
+dotnet build
+dotnet run</code></pre>
+    </section>
+
+    <section>
+      <h2>Dokumentacja i materiały źródłowe</h2>
+      <ul class="topic-list">
+        <li><a href="../docs/prg1/dotnet-cli.md">Oryginalna notatka w formacie Markdown (dotnet-cli.md)</a></li>
+        <li><a href="https://microsoft.com" target="_blank" rel="noopener noreferrer">Oficjalna dokumentacja .NET CLI (Microsoft Learn)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projekt edukacyjny — Student IT Knowledge Base</p>
+  </footer>
+</body>
+</html>
+

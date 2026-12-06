@@ -9,20 +9,23 @@
 <body>
     <header>
         <h1>Student IT Knowledge Base</h1>
+        <nav>
+            <section>
+                <ul>
+                    <li><a href="../index.html">Strona główna</a></li>
+                    <li><a href="bash.html">Bash</a></li>
+                    <li><a href="git.html">Git</a></li>
+                    <li><a href="dotnet-cli.html">.NET CLI</a></li>
+                </ul>
+            </section>
+        </nav>
     </header>
-    <nav>
-        <section>
-            <a href="../index.html">Strona główna</a>
-            <a href="pages/git.html">Git</a>
-            <a href="pages/dotnet-cli.html">.NET CLI</a>
-        </section>
-    </nav>
     <main>
         <section>
             <p></p>
         </section>
-        <section>
-            <table>
+        <section class="table-scroll">
+            <table class="command-table">
                 <caption>Bash cheatsheet</caption>
                 <thead>
                     <tr>
@@ -33,72 +36,72 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <th>git clone</th>
-                        <th>Przykład: `git clone https://github.com`</th>
-                        <th>Pobiera (klonuje) istniejące zdalne repozytorium na Twój lokalny komputer.</th>
+                        <td><code>git clone</code></td>
+                        <td><code>`git clone https://github.com`</code></td>
+                        <td>Pobiera (klonuje) istniejące zdalne repozytorium na Twój lokalny komputer.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git status</th>
-                        <th>Przykład: `git status`</th>
-                        <th>Wyświetla aktualny stan repozytorium (pokazuje zmodyfikowane pliki oraz pliki oczekujące na dodanie).</th>
+                        <td><code>git status</code></td>
+                        <td><code>`git status`</code></td>
+                        <td>Wyświetla aktualny stan repozytorium (pokazuje zmodyfikowane pliki oraz pliki oczekujące na dodanie).</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git add</th>
-                        <th>Przykład: `git add docs/warp/git.md`</th>
-                        <th>Dodaje zmiany w plikach do tzw. przechowalni (staging area), przygotowując je do zatwierdzenia.</th>
+                        <td><code>git add</code></td>
+                        <td><code>`git add docs/warp/git.md`</code></td>
+                        <td>Dodaje zmiany w plikach do tzw. przechowalni (staging area), przygotowując je do zatwierdzenia.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git commit</th>
-                        <th>Przykład: `git commit -m "docs: add Git cheatsheet"`</th>
-                        <th>Trwale zapisuje przygotowane zmiany w lokalnej historii repozytorium wraz z wiadomością opisującą zmiany.</th>
+                        <td><code>git commit</code></td>
+                        <td><code>`git commit -m "docs: add Git cheatsheet"`</code></td>
+                        <td>Trwale zapisuje przygotowane zmiany w lokalnej historii repozytorium wraz z wiadomością opisującą zmiany.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git push</th>
-                        <th>Przykład: `git push -u origin feature/git-cheatsheet`</th>
-                        <th>Wysyła Twoje lokalne zatwierdzenia (commity) do zdalnego repozytorium (np. na GitHub).</th>
+                        <td><code>git push</code></td>
+                        <td><code>`git push -u origin feature/git-cheatsheet`</code></td>
+                        <td>Wysyła Twoje lokalne zatwierdzenia (commity) do zdalnego repozytorium (np. na GitHub).</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git pull</th>
-                        <th>Przykład: `git pull origin main`</th>
-                        <th>Pobiera i automatycznie scala zmiany ze zdalnego repozytorium do Twojej aktualnej gałęzi lokalnej.</th>
+                        <td><code>git pull</code></td>
+                        <td><code>`git pull origin main`</code></td>
+                        <td>Pobiera i automatycznie scala zmiany ze zdalnego repozytorium do Twojej aktualnej gałęzi lokalnej.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git fetch</th>
-                        <th>Przykład: `git fetch origin`</th>
-                        <th>Pobiera informacje o nowych zmianach ze zdalnego repozytorium, ale nie łączy ich automatycznie z Twoim kodem.</th>
+                        <td><code>git fetch</code></td>
+                        <td><code>`git fetch origin`</code></td>
+                        <td>Pobiera informacje o nowych zmianach ze zdalnego repozytorium, ale nie łączy ich automatycznie z Twoim kodem.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git branch</th>
-                        <th>Przykład: `git branch`</th>
-                        <th>Wyświetla listę wszystkich lokalnych gałęzi lub pozwala na utworzenie nowej.</th>
+                        <td><code>git branch</code></td>
+                        <td><code>`git branch`</code></td>
+                        <td>Wyświetla listę wszystkich lokalnych gałęzi lub pozwala na utworzenie nowej.</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git switch</th>
-                        <th>Przykład: `git switch -c feature/git-cheatsheet`</th>
-                        <th>Służy do przełączania się między gałęziami (użycie z flagą `-c` tworzy nową gałąź i od razu na nią przełącza).</th>
+                        <td><code>git switch</code></td>
+                        <td><code>`git switch -c feature/git-cheatsheet`</code></td>
+                        <td>Służy do przełączania się między gałęziami (użycie z flagą `-c` tworzy nową gałąź i od razu na nią przełącza).</td>
                     </tr>
                 </tbody>
                 <tbody>
                     <tr>
-                        <th>git log</th>
-                        <th>Przykład: `git log --oneline -3`</th>
-                        <th>Pokazuje historię wykonanych commitów w bieżącej gałęzi.</th>
+                        <td><code>git log</code></td>
+                        <td><code>Przykład: `git log --oneline -3`</code></td>
+                        <td>Pokazuje historię wykonanych commitów w bieżącej gałęzi.</td>
                     </tr>
                 </tbody>
             </table>
